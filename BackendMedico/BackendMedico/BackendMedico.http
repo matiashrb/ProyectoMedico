@@ -1,0 +1,6 @@
+@BackendMedico_HostAddress = http://localhost:5179
+
+GET {{BackendMedico_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

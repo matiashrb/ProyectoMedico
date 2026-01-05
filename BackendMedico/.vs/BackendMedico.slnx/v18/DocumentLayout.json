@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\models\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Migrations\\20260102141321_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BackendMedico\\Migrations\\20260102141321_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|c:\\users\\administrator\\desktop\\proyectomedico\\backendmedico\\backendmedico\\backendmedico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{395A5C43-1930-4956-8511-70D1F9A55A49}|BackendMedico\\BackendMedico.csproj|solutionrelative:backendmedico\\backendmedico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MedicoController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Controllers\\MedicoController.cs",
+              "RelativeDocumentMoniker": "BackendMedico\\Controllers\\MedicoController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Controllers\\MedicoController.cs",
+              "RelativeToolTip": "BackendMedico\\Controllers\\MedicoController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:22:19.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260102141321_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Migrations\\20260102141321_Inicial.cs",
+              "RelativeDocumentMoniker": "BackendMedico\\Migrations\\20260102141321_Inicial.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Migrations\\20260102141321_Inicial.cs",
+              "RelativeToolTip": "BackendMedico\\Migrations\\20260102141321_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:13:21.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Program.cs",
+              "RelativeDocumentMoniker": "BackendMedico\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Program.cs",
+              "RelativeToolTip": "BackendMedico\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwCoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:06:57.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\appsettings.json",
+              "RelativeDocumentMoniker": "BackendMedico\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\appsettings.json",
+              "RelativeToolTip": "BackendMedico\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T14:04:56.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BackendMedico\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BackendMedico\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:02:28.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Models\\Medico.cs",
+              "RelativeDocumentMoniker": "BackendMedico\\Models\\Medico.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\Models\\Medico.cs",
+              "RelativeToolTip": "BackendMedico\\Models\\Medico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T13:50:44.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BackendMedico",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\BackendMedico.csproj",
+              "RelativeDocumentMoniker": "BackendMedico\\BackendMedico.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ProyectoMedico\\BackendMedico\\BackendMedico\\BackendMedico.csproj",
+              "RelativeToolTip": "BackendMedico\\BackendMedico.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T13:50:15.569Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
