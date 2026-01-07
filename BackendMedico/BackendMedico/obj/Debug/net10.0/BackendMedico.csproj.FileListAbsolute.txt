@@ -197,7 +197,6 @@ C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\De
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\BackendM.02B16F94.Up2Date
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\BackendMedico.dll
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\refint\BackendMedico.dll
@@ -207,3 +206,5 @@ C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\De
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\BackendMedico.sourcelink.json
+C:\Users\Administrator\Desktop\ProyectoMedico\BackendMedico\BackendMedico\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

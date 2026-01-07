@@ -13,5 +13,6 @@ namespace BackendMedico.Data
 
         // Representa la tabla de médicos en la base de datos
         public DbSet<Medico> Medicos { get; set; }
+        public DbSet<Paciente> Pacientes { get; set; }
     }
 }

@@ -44,6 +44,41 @@ namespace BackendMedico.Migrations
 
                     b.ToTable("Medicos");
                 });
+
+            modelBuilder.Entity("BackendMedico.Models.Paciente", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("MedicoId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasColumnType("VARCHAR(100)");
+
+                    b.Property<string>("ObraSocial")
+                        .IsRequired()
+                        .HasColumnType("VARCHAR(50)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MedicoId");
+
+                    b.ToTable("Pacientes");
+                });
+
+            modelBuilder.Entity("BackendMedico.Models.Paciente", b =>
+                {
+                    b.HasOne("BackendMedico.Models.Medico", "Medico")
+                        .WithMany()
+                        .HasForeignKey("MedicoId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Medico");
+                });
 #pragma warning restore 612, 618
         }
     }

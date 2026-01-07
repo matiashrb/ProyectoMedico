@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackendMedico")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c061c5801ec7758997bd4e79f09f80676eecb9f")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackendMedico")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackendMedico")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
